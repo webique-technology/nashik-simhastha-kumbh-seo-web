@@ -1011,7 +1011,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <div className="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0">
                 {/* 1. Enquire on WhatsApp */}
                 <a
-                  href="https://wa.me/919822012345?text=Namaste!%20I%20would%20like%20to%20enquire%20about%20spiritual%20tour%20packages%20and%20travel%20options."
+                  href="https://wa.me/917507778070?text=Namaste!%20I%20would%20like%20to%20enquire%20about%20spiritual%20tour%20packages%20and%20travel%20options."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-[#25D366] hover:bg-[#20BA5A] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shadow-lg hover:scale-105 active:scale-95"

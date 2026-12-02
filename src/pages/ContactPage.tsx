@@ -37,7 +37,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
     message: '',
   });
 
-  const partnerWhatsAppNumber = '919822012345'; // Official Mahakumbh Tours & Travels WhatsApp
+  const partnerWhatsAppNumber = '917507778070'; // Official Mahakumbh Tours & Travels WhatsApp
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -191,7 +191,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                       className="text-blue-600 hover:text-blue-800 underline"
                     >
                       <p className="text-stone-600 leading-relaxed text-xs">
-                        Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Nashik, Maharashtra 422003
+                        Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Panchavati, Nashik, Maharashtra 422003
                       </p>
                     </a>
   
@@ -208,9 +208,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                       Mahakumbh Tours and Travels Nashik Contact Number:
                     </strong>
                     <div className="space-y-0.5 text-xs">
-                      <a href="tel:7507778088" className="text-blue-600 hover:text-blue-800 underline">
+                      <a href="tel:7507778070" className="text-blue-600 hover:text-blue-800 underline">
                         <p className="font-semibold text-[#800000]">
-                          7507778088
+                          7507778070
                         </p>
                       </a>
                       

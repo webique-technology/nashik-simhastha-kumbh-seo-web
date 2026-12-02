@@ -5,7 +5,7 @@ export const StickyWhatsApp: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [userQuery, setUserQuery] = useState('');
 
-  const defaultPhone = '919422000000'; // Nashik Pilgrim Support Helpline representation
+  const defaultPhone = '917507778070'; // Nashik Pilgrim Support Helpline representation
 
   const handleOpenWhatsApp = (customMsg?: string) => {
     const text = encodeURIComponent(

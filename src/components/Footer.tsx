@@ -234,7 +234,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   >
                     <p className="text-[#d7d3d4] leading-relaxed text-xs">
                       Office Shop No 11, NYSA Business Centre, Makhmalabad Rd,
-                      Ghadge Nagar, Nashik, Maharashtra 422003
+                      Ghadge Nagar, Panchavati, Nashik, Maharashtra 422003
                     </p>
                   </a>
                 </div>
@@ -250,10 +250,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   </strong>
                   <div className="space-y-0.5 text-xs">
                     <a
-                      href="tel:7507778088"
+                      href="tel:7507778070"
                       className="text-blue-600 hover:text-blue-800 underline"
                     >
-                      <p className="font-semibold text-[#d7d3d4]">7507778088</p>
+                      <p className="font-semibold text-[#d7d3d4]">7507778070</p>
                     </a>
                   </div>
                 </div>

@@ -163,7 +163,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Right Action: Call button ONLY ICON (removed search and book/planner btn) */}
             <div className="hidden lg:flex items-center gap-3">
               <a
-                href="tel:7507778088"
+                href="tel:7507778070"
                 title="Pilgrim & Emergency Helpline: Call 112"
                 aria-label="Call Pilgrim Helpline 112"
                 className="w-11 h-11 rounded-full bg-[#FF6B00] hover:bg-[#E56000] text-white flex items-center justify-center shadow-md shadow-[#FF6B00]/30 hover:scale-105 active:scale-95 transition-all cursor-pointer border border-[#FDE68A]/40"
@@ -176,7 +176,7 @@ export const Header: React.FC<HeaderProps> = ({
             <div className="flex items-center gap-2 lg:hidden">
               {/* Call button ONLY ICON */}
               <a
-                href="tel:7507778088"
+                href="tel:7507778070"
                 title="Call 112"
                 aria-label="Call Helpline"
                 className="w-10 h-10 rounded-full bg-[#FF6B00] text-white flex items-center justify-center shadow-xs cursor-pointer"
