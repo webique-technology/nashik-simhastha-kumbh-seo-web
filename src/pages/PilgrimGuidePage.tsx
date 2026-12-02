@@ -205,7 +205,7 @@ export const PilgrimGuidePage: React.FC<PilgrimGuidePageProps> = ({
                 Connect with <strong>Mahakumbh Tours &amp; Travels Nashik</strong> and <strong>Meera Tours and Travels</strong> for all-in-one stays, cabs, and VIP darshan assistance.
               </p>
               <div className="text-[11px] text-purple-700 font-semibold bg-purple-50 p-2.5 rounded-lg border border-purple-200">
-                Helpline: +91 98220 12345 · 12 Years of Experience
+                Helpline: +91 7507778070 · 12 Years of Experience
               </div>
             </div>
           </div>

@@ -1246,7 +1246,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 </span>
                 <span className="flex items-center gap-1.5 text-amber-300 font-bold">
                   <Phone className="w-4 h-4 text-[#F59E0B]" />
-                  <span>+91 98220 12345</span>
+                  <span>+91 7507778070</span>
                 </span>
               </div>
             </div>
